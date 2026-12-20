@@ -1,0 +1,6 @@
+{
+  "name": "MILLET AI – Intelligent Bakery Research & Optimization Platform",
+  "description": "Scientific SaaS demonstration platform for developing millet-based bakery formulations with nutritional analysis, sensory evaluation, consumer sentiment review, and lab validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
